@@ -3,6 +3,8 @@
 JavaScript and TypeScript client for Crawlora's hosted Cricbuzz API.
 It exposes 35 API endpoints for cricket matches, schedules, news, rankings, series, and records through [Crawlora](https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=cricbuzz-javascript-homepage). It does not run a browser or scrape Cricbuzz locally. A Crawlora account and `CRAWLORA_API_KEY` are required, and API use is billed under your Crawlora account. Crawlora is independent from and not endorsed by Cricbuzz or its owners.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=cricbuzz-javascript-playground) · [Sign up](https://crawlora.net/signup?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=cricbuzz-javascript-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=cricbuzz-javascript-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=cricbuzz-javascript-pricing)
+
 ## Install
 
 ```sh
