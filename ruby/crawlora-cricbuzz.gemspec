@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-cricbuzz"
   spec.version = Crawlora::Cricbuzz::VERSION
   spec.summary = "Cricbuzz API client for Crawlora (35 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Cricbuzz API. Covers cricket matches, schedules, news, rankings, series, and records across 35 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Cricbuzz API. Access cricket matches, schedules, news, rankings, series, and records. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
